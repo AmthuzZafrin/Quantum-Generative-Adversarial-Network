@@ -1,0 +1,4 @@
+Python 3.11+
+ Qiskit & Qiskit-Aer
+ PyTorch
+ Numpy
